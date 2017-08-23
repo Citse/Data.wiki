@@ -5,3 +5,7 @@ Nossa São Paulo - Missão e Visão http://www.nossasaopaulo.org.br/instituciona
 Fórum permanente de combate a corrupção: http://www.prr5.mpf.mp.br/forum/pagina_fiscalizacao.html
 
 Controle Social - Órgãos de Fiscalização: http://www.portaldatransparencia.gov.br/controleSocial/OrgaosFiscalizacao.asp
+
+Observatório Social do Brasil http://osbrasil.org.br/
+
+Transparência Brasil http://www.transparencia.org.br/
